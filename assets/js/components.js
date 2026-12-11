@@ -78,7 +78,8 @@
               <ul class="dk_footer_social">
                 <li><a href="https://www.instagram.com/dk_creative_studio_" target="_blank" rel="noopener"
                     aria-label="Instagram"><iconify-icon icon="mdi:instagram"></iconify-icon></a></li>
-                <li><a href="#" aria-label="LinkedIn"><iconify-icon icon="mdi:linkedin"></iconify-icon></a></li>
+                <li><a href="https://www.linkedin.com/in/dhruvin-kachhiya-b8784941b" target="_blank" rel="noopener"
+                    aria-label="LinkedIn"><iconify-icon icon="mdi:linkedin"></iconify-icon></a></li>
                 <li><a href="#" aria-label="Facebook"><iconify-icon icon="mdi:facebook"></iconify-icon></a></li>
                 <li><a href="#" aria-label="Behance"><iconify-icon icon="mdi:behance"></iconify-icon></a></li>
               </ul>
@@ -98,6 +99,33 @@
                 <li><a href="${P}#about">About</a></li>
                 <li><a href="${P}#portfolio">Portfolio</a></li>
                 <li><a href="${P}#testimonials">Testimonials</a></li>
+              </ul>
+            </div>
+            <div class="dk_footer_col">
+              <h5 class="dk_footer_heading">Contact</h5>
+              <ul class="dk_footer_contact">
+                <li>
+                  <iconify-icon icon="mdi:email-outline"></iconify-icon>
+                  <div class="dk_footer_contact_body">
+                    <span class="dk_footer_contact_label">Email</span>
+                    <a href="mailto:dkstudio370@gmail.com">dkstudio370@gmail.com</a>
+                  </div>
+                </li>
+                <li>
+                  <iconify-icon icon="mdi:phone-outline"></iconify-icon>
+                  <div class="dk_footer_contact_body">
+                    <span class="dk_footer_contact_label">Phone</span>
+                    <a href="tel:+919157638051">+91 91576 38051</a>
+                  </div>
+                </li>
+                <li>
+                  <iconify-icon icon="mdi:map-marker-outline"></iconify-icon>
+                  <div class="dk_footer_contact_body">
+                    <span class="dk_footer_contact_label">Address</span>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Nr+Abu+Vihar+Hall%2C+Ram+Nagar%2C+Sabarmati%2C+Ahmedabad%2C+Gujarat+380005"
+                      target="_blank" rel="noopener">Opposite Nr Abu Vihar Hall,<br />Ram Nagar, Sabarmati,<br />Ahmedabad, Gujarat 380005.</a>
+                  </div>
+                </li>
               </ul>
               <p class="dk_footer_questions">Have a project in mind?</p>
               <a href="contact.html" class="dk_footer_btn">Let's work together <span
